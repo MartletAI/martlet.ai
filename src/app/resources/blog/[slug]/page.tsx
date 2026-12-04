@@ -542,6 +542,586 @@ const OPEN_GRAPH_BY_SLUG: Record<string, Pick<Metadata, "openGraph" | "twitter">
       images: [`${SITE_URL}/assets/blog/cms-unlinked-chart-reviews-medicare-advantage/cms-unlinked-chart-reviews-medicare-advantage-infographic.jpg`],
     },
   },
+  "in-house-vs-outsourced-hcc-coding": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/in-house-vs-outsourced-hcc-coding`,
+      title: "In-house vs outsourced HCC coding in 2026: the cost model | Martlet AI",
+      description:
+        "Automated in-house HCC coding costs about $1.4M per million charts vs $4.2M outsourced. See the cost model and who repays CMS when the codes fail audit.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/in-house-vs-outsourced-hcc-coding/in-house-vs-outsourced-hcc-coding-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "The Accountability Gap: vendors earn contingency fees on chart reviews that find new HCCs, but the MA organization signs the CMS attestation and carries the settlement, repayment, and audit exposure",
+        },
+      ],
+      publishedTime: "2026-08-04T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "In-house vs outsourced HCC coding in 2026: the cost model | Martlet AI",
+      description:
+        "Automated in-house HCC coding costs about $1.4M per million charts vs $4.2M outsourced. See the cost model and who repays CMS when the codes fail audit.",
+      images: [`${SITE_URL}/assets/blog/in-house-vs-outsourced-hcc-coding/in-house-vs-outsourced-hcc-coding-infographic.jpg`],
+    },
+  },
+  "in-house-hcc-coding-break-even": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/in-house-hcc-coding-break-even`,
+      title: "In-House HCC Coding: Where the Break-Even Lands | Martlet AI",
+      description:
+        "Model the break-even on bringing HCC coding in-house: direct cost, RAF capture lift, and audit liability, run for a 200,000-life Medicare Advantage plan.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/in-house-hcc-coding-break-even/in-house-hcc-coding-break-even-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "When In-House HCC Coding Pays Off: the cost advantage shifts at 100K–150K Medicare Advantage lives",
+        },
+      ],
+      publishedTime: "2026-08-06T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "In-House HCC Coding: Where the Break-Even Lands | Martlet AI",
+      description:
+        "Model the break-even on bringing HCC coding in-house: direct cost, RAF capture lift, and audit liability, run for a 200,000-life Medicare Advantage plan.",
+      images: [`${SITE_URL}/assets/blog/in-house-hcc-coding-break-even/in-house-hcc-coding-break-even-infographic.jpg`],
+    },
+  },
+  "healthcare-specific-vs-frontier-llms-hcc-coding": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/healthcare-specific-vs-frontier-llms-hcc-coding`,
+      title: "Healthcare-specific vs frontier LLMs: the 8.6-point HCC gap | Martlet AI",
+      description:
+        "Healthcare-specific medical LLMs outperform frontier models by up to 8.6 points on 13 clinical benchmarks. What that gap costs your HCC coding accuracy.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/healthcare-specific-vs-frontier-llms-hcc-coding/healthcare-specific-vs-frontier-llms-hcc-coding-infographic.png`,
+          width: 1200,
+          height: 628,
+          alt: "The Clinical Model Advantage: healthcare-specific LLMs consistently outperform general models across key clinical benchmarks — 8.6 point peak accuracy gap, 18-36 months to match clinical performance",
+        },
+      ],
+      publishedTime: "2026-08-11T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Healthcare-specific vs frontier LLMs: the 8.6-point HCC gap | Martlet AI",
+      description:
+        "Healthcare-specific medical LLMs outperform frontier models by up to 8.6 points on 13 clinical benchmarks. What that gap costs your HCC coding accuracy.",
+      images: [`${SITE_URL}/assets/blog/healthcare-specific-vs-frontier-llms-hcc-coding/healthcare-specific-vs-frontier-llms-hcc-coding-infographic.png`],
+    },
+  },
+  "two-way-retrospective-hcc-coding": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/two-way-retrospective-hcc-coding`,
+      title: "Two-way retrospective HCC coding: the 2026 standard | Martlet AI",
+      description:
+        "A $117.7M DOJ settlement made one-way chart review a liability. See what two-way HCC coding requires and how to phase the redesign this cycle.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/two-way-retrospective-hcc-coding/two-way-retrospective-hcc-coding-infographic.png`,
+          width: 1200,
+          height: 628,
+          alt: "Two-Way Retrospective Coding: retrospective review produces both add and delete outputs, backed by MEAT criteria and the V28 map",
+        },
+      ],
+      publishedTime: "2026-08-13T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Two-way retrospective HCC coding: the 2026 standard | Martlet AI",
+      description:
+        "A $117.7M DOJ settlement made one-way chart review a liability. See what two-way HCC coding requires and how to phase the redesign this cycle.",
+      images: [`${SITE_URL}/assets/blog/two-way-retrospective-hcc-coding/two-way-retrospective-hcc-coding-infographic.png`],
+    },
+  },
+  "cms-hcc-v28-production-mapping": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/cms-hcc-v28-production-mapping`,
+      title: "HCC V28 in Production: 2,000 Codes That No Longer Count | Martlet AI",
+      description:
+        "V28 now drives 100% of MA risk-adjustment payment. Why hard-coded model versions break RADV backfill, and how payment-year-aware mapping fixes it.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/cms-hcc-v28-production-mapping/cms-hcc-v28-production-mapping-infographic.png`,
+          width: 1200,
+          height: 628,
+          alt: "V28 Removed More Than 2,000 Codes: ~9,797 valid ICD-10-CM codes under V24 to 7,770 under V28, an aggregate 5.8% risk score reduction",
+        },
+      ],
+      publishedTime: "2026-08-18T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "HCC V28 in Production: 2,000 Codes That No Longer Count | Martlet AI",
+      description:
+        "V28 now drives 100% of MA risk-adjustment payment. Why hard-coded model versions break RADV backfill, and how payment-year-aware mapping fixes it.",
+      images: [`${SITE_URL}/assets/blog/cms-hcc-v28-production-mapping/cms-hcc-v28-production-mapping-infographic.png`],
+    },
+  },
+  "success-commission-hcc-coding-conflict": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/success-commission-hcc-coding-conflict`,
+      title: "Success-commission HCC coding: the plan absorbs audit risk | Martlet AI",
+      description:
+        "Success-commission vendors are paid 15-30% of captures while the plan repays CMS at RADV. How to restructure your HCC coding contract in 2026.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/success-commission-hcc-coding-conflict/success-commission-hcc-coding-conflict-infographic.png`,
+          width: 1200,
+          height: 628,
+          alt: "The Structural Conflict in Success-Commission Coding: capture revenue flow rewards the vendor while audit liability flow leaves the plan bearing 100% of audit risk",
+        },
+      ],
+      publishedTime: "2026-08-20T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Success-commission HCC coding: the plan absorbs audit risk | Martlet AI",
+      description:
+        "Success-commission vendors are paid 15-30% of captures while the plan repays CMS at RADV. How to restructure your HCC coding contract in 2026.",
+      images: [`${SITE_URL}/assets/blog/success-commission-hcc-coding-conflict/success-commission-hcc-coding-conflict-infographic.png`],
+    },
+  },
+  "prospective-hcc-coding-query-fatigue": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/prospective-hcc-coding-query-fatigue`,
+      title: "Prospective HCC coding without query fatigue: alert design | Martlet AI",
+      description:
+        "Physician attention is the budget your prospective HCC program spends. A four-pass pre-visit filter cuts point-of-care alerts to 1–3 per visit.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/prospective-hcc-coding-query-fatigue/prospective-hcc-coding-query-fatigue-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Prospective Coding Without Fatigue: four filters narrow a broad pool to actionable point-of-care suggestions",
+        },
+      ],
+      publishedTime: "2026-08-25T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Prospective HCC coding without query fatigue: alert design | Martlet AI",
+      description:
+        "Physician attention is the budget your prospective HCC program spends. A four-pass pre-visit filter cuts point-of-care alerts to 1–3 per visit.",
+      images: [`${SITE_URL}/assets/blog/prospective-hcc-coding-query-fatigue/prospective-hcc-coding-query-fatigue-infographic.jpg`],
+    },
+  },
+  "v28-risk-score-reduction-ma-plan": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/v28-risk-score-reduction-ma-plan`,
+      title: "V28 risk score reduction for a 200,000-life MA plan",
+      description:
+        "Model V28's 5.8% risk score reduction for a 200,000-life Medicare Advantage plan, including revenue impact, recovery scenarios, and audit-adjusted ROI.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/v28-risk-score-reduction-ma-plan/v28-risk-score-reduction-ma-plan-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Modeling V28's 5.8% risk score reduction: baseline $2.88B, V28 reduction −$167M, coding recovery +$50M–$83M, net position $2.76B–$2.80B, based on 200,000 MA lives at $1,200 average PMPM, with 268 new mappings and 30–50% potential recovery",
+        },
+      ],
+      publishedTime: "2026-08-27T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "V28 risk score reduction for a 200,000-life MA plan",
+      description:
+        "Model V28's 5.8% risk score reduction for a 200,000-life Medicare Advantage plan, including revenue impact, recovery scenarios, and audit-adjusted ROI.",
+      images: [`${SITE_URL}/assets/blog/v28-risk-score-reduction-ma-plan/v28-risk-score-reduction-ma-plan-infographic.jpg`],
+    },
+  },
+  "retrospective-hcc-coding-missed-chronic-conditions": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/retrospective-hcc-coding-missed-chronic-conditions`,
+      title: "Retrospective HCC Coding: Why Chronic Conditions Get Missed | Martlet AI",
+      description:
+        "Chronic conditions documented in the chart go uncoded. Cross-document reasoning and MEAT validation close the capture gap in retrospective HCC coding.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/retrospective-hcc-coding-missed-chronic-conditions/retrospective-hcc-coding-missed-chronic-conditions-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Three Patterns That Account for Most Misses: HCC sweeps miss conditions when evidence needs context — medication-implied diagnoses, negation or context patterns, cross-document dependencies",
+        },
+      ],
+      publishedTime: "2026-09-01T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Retrospective HCC Coding: Why Chronic Conditions Get Missed | Martlet AI",
+      description:
+        "Chronic conditions documented in the chart go uncoded. Cross-document reasoning and MEAT validation close the capture gap in retrospective HCC coding.",
+      images: [`${SITE_URL}/assets/blog/retrospective-hcc-coding-missed-chronic-conditions/retrospective-hcc-coding-missed-chronic-conditions-infographic.jpg`],
+    },
+  },
+  "prospective-vs-retrospective-hcc-capture-economics": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/prospective-vs-retrospective-hcc-capture-economics`,
+      title: "Prospective vs Retrospective HCC Coding: Cost per RAF Point | Martlet AI",
+      description:
+        "Model prospective vs retrospective HCC capture for a 200,000-life MA plan: cost per RAF point, audit posture after the DOJ March 2026 settlement.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/prospective-vs-retrospective-hcc-capture-economics/prospective-vs-retrospective-hcc-capture-economics-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Prospective vs. Retrospective HCC Economics: prospective costs $80–120 per RAF point with stronger audit evidence, retrospective costs $670–1,330 per RAF point and depends on existing chart quality",
+        },
+      ],
+      publishedTime: "2026-09-03T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Prospective vs Retrospective HCC Coding: Cost per RAF Point | Martlet AI",
+      description:
+        "Model prospective vs retrospective HCC capture for a 200,000-life MA plan: cost per RAF point, audit posture after the DOJ March 2026 settlement.",
+      images: [`${SITE_URL}/assets/blog/prospective-vs-retrospective-hcc-capture-economics/prospective-vs-retrospective-hcc-capture-economics-infographic.jpg`],
+    },
+  },
+  "general-purpose-llms-clinical-chart-extraction": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/general-purpose-llms-clinical-chart-extraction`,
+      title: "Why general-purpose LLMs fail at clinical chart extraction",
+      description:
+        "General-purpose LLMs pass medical boards yet miss HCCs in real charts. Five failure modes in clinical extraction, ranked by operational impact.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/general-purpose-llms-clinical-chart-extraction/general-purpose-llms-clinical-chart-extraction-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Taxonomy diagram showing the five structural failure modes general-purpose language models exhibit when reading clinical text: negation handling, abbreviation ambiguity, temporal reasoning, section-aware reading, and cross-chart reasoning",
+        },
+      ],
+      publishedTime: "2026-09-08T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Why general-purpose LLMs fail at clinical chart extraction",
+      description:
+        "General-purpose LLMs pass medical boards yet miss HCCs in real charts. Five failure modes in clinical extraction, ranked by operational impact.",
+      images: [`${SITE_URL}/assets/blog/general-purpose-llms-clinical-chart-extraction/general-purpose-llms-clinical-chart-extraction-infographic.jpg`],
+    },
+  },
+  "v28-meat-documentation-standard": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/v28-meat-documentation-standard`,
+      title: "V28 Documentation Precision: MEAT Criteria Standard for 2026",
+      description:
+        "See what V28 documentation requires in 2026: MEAT criteria for HCC coding, code specificity, CDI workflows, and evidence that holds up in RADV review.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/v28-meat-documentation-standard/v28-meat-documentation-standard-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Conceptual framework diagram showing the four MEAT documentation components — Monitor, Evaluate, Assess, Treat — as a unified structure",
+        },
+      ],
+      publishedTime: "2026-09-10T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "V28 Documentation Precision: MEAT Criteria Standard for 2026",
+      description:
+        "See what V28 documentation requires in 2026: MEAT criteria for HCC coding, code specificity, CDI workflows, and evidence that holds up in RADV review.",
+      images: [`${SITE_URL}/assets/blog/v28-meat-documentation-standard/v28-meat-documentation-standard-infographic.jpg`],
+    },
+  },
+  "retrospective-hcc-coding-million-chart-scale": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/retrospective-hcc-coding-million-chart-scale`,
+      title: "Retrospective HCC coding at million-chart scale | Martlet AI",
+      description:
+        "Where retrospective HCC coding breaks past 500,000 charts a year, and how to design for it: accuracy floors, reviewer capacity, evidence packets, audit logs.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/retrospective-hcc-coding-million-chart-scale/retrospective-hcc-coding-million-chart-scale-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "What changes in retrospective HCC coding at million-chart scale: 50,000 charts works cleanly with human review, 500,000 charts requires triage and continuous evidence assembly, 5 million charts requires chart staging, parallel coding, and layered storage with an append-only audit log",
+        },
+      ],
+      publishedTime: "2026-09-15T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Retrospective HCC coding at million-chart scale | Martlet AI",
+      description:
+        "Where retrospective HCC coding breaks past 500,000 charts a year, and how to design for it: accuracy floors, reviewer capacity, evidence packets, audit logs.",
+      images: [`${SITE_URL}/assets/blog/retrospective-hcc-coding-million-chart-scale/retrospective-hcc-coding-million-chart-scale-infographic.jpg`],
+    },
+  },
+  "medicare-advantage-fca-enforcement-risk-bearingproviders": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/medicare-advantage-fca-enforcement-risk-bearingproviders`,
+      title: "Percentage-of-Premium Contracts: $558M Risk Adjustment Lesson",
+      description:
+        "Three August 2026 FCA settlements totaling $558M hit risk-bearing providers. Four contract terms and a mock audit to limit your HCC coding exposure.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/medicare-advantage-fca-enforcement-risk-bearingproviders/medicare-advantage-fca-enforcement-risk-bearingproviders-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Diagram of Medicare Advantage percentage-of-premium payment flow with 2026 False Claims Act settlement markers on the provider group: CMS sets MA payments, the MA plan receives premium payments and manages risk, the provider group delivers care and assumes financial risk for a percentage of premium, with $558M at stake from the August 3, 24, and 26 settlement activity",
+        },
+      ],
+      publishedTime: "2026-09-17T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Percentage-of-Premium Contracts: $558M Risk Adjustment Lesson",
+      description:
+        "Three August 2026 FCA settlements totaling $558M hit risk-bearing providers. Four contract terms and a mock audit to limit your HCC coding exposure.",
+      images: [`${SITE_URL}/assets/blog/medicare-advantage-fca-enforcement-risk-bearingproviders/medicare-advantage-fca-enforcement-risk-bearingproviders-infographic.jpg`],
+    },
+  },
+  "payment-year-discipline-icd10fy2027-py2024-radv": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/payment-year-discipline-icd10fy2027-py2024-radv`,
+      title: "FY2027 ICD-10-CM & the First V24/V28 RADV Audit",
+      description:
+        "See how 190 new FY2027 ICD-10-CM codes and the 67/33 PY2024 V24/V28 blend affect HCC mapping, audit evidence, eligibility rules, and submission.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/payment-year-discipline-icd10fy2027-py2024-radv/payment-year-discipline-icd10fy2027-py2024-radv-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "FY2027 ICD-10-CM & V24/V28 RADV audit: 2026 dates of service split at the October 1 ICD-10-CM cutover between FY2026 and FY2027 code sets, and 2023 dates of service risk-adjusted on a 67% V24 / 33% V28 blend applied in the PY2024 RADV audit",
+        },
+      ],
+      publishedTime: "2026-09-22T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "FY2027 ICD-10-CM & the First V24/V28 RADV Audit",
+      description:
+        "See how 190 new FY2027 ICD-10-CM codes and the 67/33 PY2024 V24/V28 blend affect HCC mapping, audit evidence, eligibility rules, and submission.",
+      images: [`${SITE_URL}/assets/blog/payment-year-discipline-icd10fy2027-py2024-radv/payment-year-discipline-icd10fy2027-py2024-radv-infographic.jpg`],
+    },
+  },
+  "standing-radv-response-programcost": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/standing-radv-response-programcost`,
+      title: "RADV Audit Response: Staffing a Standing Program in 2026",
+      description:
+        "Four RADV audits are open at once. See the record counts, the $100K–$150K surge cost per payment year, and the 2–3 person team that replaces it.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/standing-radv-response-programcost/standing-radv-response-programcost-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Calendar of overlapping CMS RADV audit windows for payment years 2020 through 2025 across 2026 and early 2027",
+        },
+      ],
+      publishedTime: "2026-10-01T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "RADV Audit Response: Staffing a Standing Program in 2026",
+      description:
+        "Four RADV audits are open at once. See the record counts, the $100K–$150K surge cost per payment year, and the 2–3 person team that replaces it.",
+      images: [`${SITE_URL}/assets/blog/standing-radv-response-programcost/standing-radv-response-programcost-infographic.jpg`],
+    },
+  },
+  "cms-radv-sampling-frame-mockaudit": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/cms-radv-sampling-frame-mockaudit`,
+      title: "RADV Sampling Frame: How to Match CMS in a Mock Audit",
+      description:
+        "CMS draws RADV samples from the top risk quartile, so 35 random members is only a QA check. Get the frame rules, extrapolation math and sampler design.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/cms-radv-sampling-frame-mockaudit/cms-radv-sampling-frame-mockaudit-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Nested diagram showing how a CMS RADV sample is drawn from the top-quartile improper-payment frame rather than the full contract membership",
+        },
+      ],
+      publishedTime: "2026-10-06T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "RADV Sampling Frame: How to Match CMS in a Mock Audit",
+      description:
+        "CMS draws RADV samples from the top risk quartile, so 35 random members is only a QA check. Get the frame rules, extrapolation math and sampler design.",
+      images: [`${SITE_URL}/assets/blog/cms-radv-sampling-frame-mockaudit/cms-radv-sampling-frame-mockaudit-infographic.jpg`],
+    },
+  },
+  "aco-risk-adjustment-lead-modelcap": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/aco-risk-adjustment-lead-modelcap`,
+      title: "ACO Coding Under LEAD’s 3% Cap: Accuracy Over Capture",
+      description:
+        "Above LEAD’s 3% risk-score cap, a captured HCC adds nothing to the benchmark and still carries full audit exposure. Here is the 2027 ACO coding plan.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/aco-risk-adjustment-lead-modelcap/aco-risk-adjustment-lead-modelcap-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Chart showing ACO risk-score growth under the LEAD 3% cap, with growth above the cap earning no benchmark credit while still carrying audit exposure",
+        },
+      ],
+      publishedTime: "2026-10-08T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "ACO Coding Under LEAD’s 3% Cap: Accuracy Over Capture",
+      description:
+        "Above LEAD’s 3% risk-score cap, a captured HCC adds nothing to the benchmark and still carries full audit exposure. Here is the 2027 ACO coding plan.",
+      images: [`${SITE_URL}/assets/blog/aco-risk-adjustment-lead-modelcap/aco-risk-adjustment-lead-modelcap-infographic.jpg`],
+    },
+  },
+  "hcc-coding-precisionevaluation-protocol": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/hcc-coding-precisionevaluation-protocol`,
+      title: "99% Precision on Automated HCCs: The Evaluation Protocol",
+      description:
+        "How Martlet AI measures 99% precision on automated HCCs: two-coder gold standard, calibrated thresholds, and the 5% exception queue. Check any vendor’s number.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/hcc-coding-precisionevaluation-protocol/hcc-coding-precisionevaluation-protocol-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Calibration chart showing predicted confidence against observed precision for HCC decisions, with the automation threshold marked",
+        },
+      ],
+      publishedTime: "2026-10-13T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "99% Precision on Automated HCCs: The Evaluation Protocol",
+      description:
+        "How Martlet AI measures 99% precision on automated HCCs: two-coder gold standard, calibrated thresholds, and the 5% exception queue. Check any vendor’s number.",
+      images: [`${SITE_URL}/assets/blog/hcc-coding-precisionevaluation-protocol/hcc-coding-precisionevaluation-protocol-infographic.jpg`],
+    },
+  },
+  "amendment-provenance-hcc-coding": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/amendment-provenance-hcc-coding`,
+      title: "Amendment Provenance: Catching Late Addenda in HCC Coding",
+      description:
+        "Amendment provenance records who changed a clinical note and when. See five fields and four checks that flag late addenda before an HCC is submitted.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/amendment-provenance-hcc-coding/amendment-provenance-hcc-coding-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Diagram of an original clinical note and a later amendment, showing the timestamp, author, and added text that route an HCC to exception review",
+        },
+      ],
+      publishedTime: "2026-10-15T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Amendment Provenance: Catching Late Addenda in HCC Coding",
+      description:
+        "Amendment provenance records who changed a clinical note and when. See five fields and four checks that flag late addenda before an HCC is submitted.",
+      images: [`${SITE_URL}/assets/blog/amendment-provenance-hcc-coding/amendment-provenance-hcc-coding-infographic.jpg`],
+    },
+  },
 };
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

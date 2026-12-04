@@ -368,6 +368,35 @@ const OPEN_GRAPH_BY_SLUG: Record<string, Pick<Metadata, "openGraph" | "twitter">
       images: [`${SITE_URL}/assets/blog/medicare-advantage-rates/medicare-advantage-rates-infographic.jpg`],
     },
   },
+  "what-are-hcc-coding-gaps": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/what-are-hcc-coding-gaps`,
+      title: "What Are HCC Coding Gaps | Martlet AI",
+      description:
+        "Learn what HCC coding gaps are, why they occur in risk adjustment programs, and how they affect RAF scores and healthcare reimbursement.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/what-are-hcc-coding-gaps/hcc-coding-gaps-infographic.jpg`,
+          width: 1200,
+          height: 647,
+          alt: "What Are HCC Coding Gaps: causes, impact, and solutions",
+        },
+      ],
+      publishedTime: "2026-07-14T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "What Are HCC Coding Gaps | Martlet AI",
+      description:
+        "Learn what HCC coding gaps are, why they occur in risk adjustment programs, and how they affect RAF scores and healthcare reimbursement.",
+      images: [`${SITE_URL}/assets/blog/what-are-hcc-coding-gaps/hcc-coding-gaps-infographic.jpg`],
+    },
+  },
 };
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

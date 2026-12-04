@@ -397,6 +397,151 @@ const OPEN_GRAPH_BY_SLUG: Record<string, Pick<Metadata, "openGraph" | "twitter">
       images: [`${SITE_URL}/assets/blog/what-are-hcc-coding-gaps/hcc-coding-gaps-infographic.jpg`],
     },
   },
+  "rxhcc-risk-adjustment": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/rxhcc-risk-adjustment`,
+      title: "RxHCC Risk Adjustment | Martlet AI",
+      description:
+        "Learn what RxHCC is, how the RxHCC risk adjustment model works, and how it affects Medicare Part D payments and prescription drug cost predictions.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/rxhcc-risk-adjustment/rxhcc-risk-adjustment-infographic.jpg`,
+          width: 1200,
+          height: 647,
+          alt: "Key aspects of RxHCC risk adjustment: purpose, how it works, data source, hierarchy system, and 2025-2026 updates",
+        },
+      ],
+      publishedTime: "2026-07-16T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "RxHCC Risk Adjustment | Martlet AI",
+      description:
+        "Learn what RxHCC is, how the RxHCC risk adjustment model works, and how it affects Medicare Part D payments and prescription drug cost predictions.",
+      images: [`${SITE_URL}/assets/blog/rxhcc-risk-adjustment/rxhcc-risk-adjustment-infographic.jpg`],
+    },
+  },
+  "certified-risk-adjustment-coder": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/certified-risk-adjustment-coder`,
+      title: "Certified Risk Adjustment Coder (CRC) | Martlet AI",
+      description:
+        "Learn what a Certified Risk Adjustment Coder (CRC) does, how CRC certification works, and why risk adjustment coding is critical for healthcare reimbursement.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/certified-risk-adjustment-coder/certified-risk-adjustment-coder-infographic.jpg`,
+          width: 1200,
+          height: 647,
+          alt: "Certified Risk Adjustment Coder (CRC): what they do and how certification works",
+        },
+      ],
+      publishedTime: "2026-07-21T00:00:00Z",
+      authors: [`${SITE_URL}/author/ritwik-jain`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Certified Risk Adjustment Coder (CRC) | Martlet AI",
+      description:
+        "Learn what a Certified Risk Adjustment Coder (CRC) does, how CRC certification works, and why risk adjustment coding is critical for healthcare reimbursement.",
+      images: [`${SITE_URL}/assets/blog/certified-risk-adjustment-coder/certified-risk-adjustment-coder-infographic.jpg`],
+    },
+  },
+  "cms-hcc-v28-100-percent": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/cms-hcc-v28-100-percent`,
+      title: "CMS-HCC V28 at 100%: How 2026 Changes Risk Adjustment | Martlet AI",
+      description:
+        "In 2026, CMS-HCC V28 runs at full weight, with 115 HCCs, 7,770 mapped codes, and 2,027 fewer payable diagnoses. See what changed and how to adapt your coding.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/cms-hcc-v28-100-percent/cms-hcc-v28-100-percent-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "CMS-HCC V28 at 100% (2026): more HCCs, fewer payable diagnosis codes, greater documentation specificity",
+        },
+      ],
+      publishedTime: "2026-07-23T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "CMS-HCC V28 at 100%: How 2026 Changes Risk Adjustment | Martlet AI",
+      description:
+        "In 2026, CMS-HCC V28 runs at full weight, with 115 HCCs, 7,770 mapped codes, and 2,027 fewer payable diagnoses. See what changed and how to adapt your coding.",
+      images: [`${SITE_URL}/assets/blog/cms-hcc-v28-100-percent/cms-hcc-v28-100-percent-infographic.jpg`],
+    },
+  },
+  "add-only-hcc-coding": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/add-only-hcc-coding`,
+      title: "Add-Only HCC Coding: Why $673.7M in DOJ Settlements Changed Everything | Martlet AI",
+      description:
+        "Two settlements in 3 months: $117.7M + $556M. Why add-only programs are now high-risk. Learn two-way HCC review requirements, MEAT standards, and how to rebuild compliance.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/add-only-hcc-coding/add-only-hcc-coding-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "Add-Only HCC Review Creates One-Way Compliance Risk: validate additions and deletions with equal evidence",
+        },
+      ],
+      publishedTime: "2026-07-28T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Add-Only HCC Coding: Why $673.7M in DOJ Settlements Changed Everything | Martlet AI",
+      description:
+        "Two settlements in 3 months: $117.7M + $556M. Why add-only programs are now high-risk. Learn two-way HCC review requirements, MEAT standards, and how to rebuild compliance.",
+      images: [`${SITE_URL}/assets/blog/add-only-hcc-coding/add-only-hcc-coding-infographic.jpg`],
+    },
+  },
+  "cms-unlinked-chart-reviews-medicare-advantage": {
+    openGraph: {
+      type: "article",
+      siteName: "Martlet AI",
+      locale: "en_US",
+      url: `${SITE_URL}/resources/blog/cms-unlinked-chart-reviews-medicare-advantage`,
+      title: "CMS Ends Unlinked Chart Reviews in MA: The $7.12B HCC Change | Martlet AI",
+      description:
+        "CMS finalized excluding unlinked chart review and audio-only diagnoses from CY2027 risk scores, a $7.12B change. What it means for your HCC coding pipeline.",
+      images: [
+        {
+          url: `${SITE_URL}/assets/blog/cms-unlinked-chart-reviews-medicare-advantage/cms-unlinked-chart-reviews-medicare-advantage-infographic.jpg`,
+          width: 1200,
+          height: 628,
+          alt: "The End of Unlinked Chart Reviews: CMS now requires HCCs to be linked and documented at the encounter level",
+        },
+      ],
+      publishedTime: "2026-07-30T00:00:00Z",
+      authors: [`${SITE_URL}/author/hasham-ul-haq`],
+      section: "Insights",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "CMS Ends Unlinked Chart Reviews in MA: The $7.12B HCC Change | Martlet AI",
+      description:
+        "CMS finalized excluding unlinked chart review and audio-only diagnoses from CY2027 risk scores, a $7.12B change. What it means for your HCC coding pipeline.",
+      images: [`${SITE_URL}/assets/blog/cms-unlinked-chart-reviews-medicare-advantage/cms-unlinked-chart-reviews-medicare-advantage-infographic.jpg`],
+    },
+  },
 };
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {

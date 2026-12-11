@@ -49,9 +49,28 @@ const nextConfig: NextConfig = {
     ];
   },
 
+  // Trailing slashes are handled by the last rule in redirects(), so legacy URLs redirect in one hop
+  skipTrailingSlashRedirect: true,
+
   // 301 redirects for broken/legacy URLs
   async redirects() {
     return [
+      {
+        source: "/audit-ready-hcc-coding-software-for-risk-adjustment",
+        destination: "/resources/blog/hcc-risk-adjustment-coding",
+        statusCode: 301,
+      },
+      {
+        source: "/how-ai-can-support-hcc-coding-teams-preparing-for-the-transition-to-v28",
+        destination: "/resources/blog/hcc-v28",
+        statusCode: 301,
+      },
+      {
+        source:
+          "/how-the-2026-medicare-advantage-rate-announcement-creates-new-opportunities-for-health-tech-innovation",
+        destination: "/resources/blog/medicare-advantage-rates",
+        statusCode: 301,
+      },
       {
         source:
           "/radv-audit-readiness-what-compliance-teams-should-ask-their-vendors",
@@ -196,6 +215,12 @@ const nextConfig: NextConfig = {
       {
         source: "/blogs",
         destination: "/resources/blog",
+        permanent: true,
+      },
+      // Next.js's default trailing-slash removal, turned off above; must stay last
+      {
+        source: "/:path+/",
+        destination: "/:path+",
         permanent: true,
       },
     ];
